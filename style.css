@@ -1,0 +1,244 @@
+/* ===== General Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Body Styling ===== */
+body {
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* ===== Header ===== */
+.head {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+    padding: 25px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.head .heading {
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.head nav ul.list {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.FBtn {
+    padding: 12px 25px;
+    border: 2px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.FBtn::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #fff;
+    transition: 0.3s;
+}
+
+.FBtn:hover::after {
+    width: 100%;
+}
+
+.FBtn:hover {
+    background: rgba(255,255,255,0.1);
+    transform: scale(1.05);
+}
+
+/* ===== First Section (Hero) ===== */
+.Fsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 90vh;
+    text-align: center;
+    background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+    color: #fff;
+    padding: 20px;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.Fsection h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.Fsection p {
+    font-size: 1.2rem;
+    color: #f1f1f1;
+}
+
+/* ===== About Section ===== */
+.Ssection {
+    background: #fff;
+    padding: 70px 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    border-radius: 15px;
+    margin: 40px auto;
+    max-width: 900px;
+}
+
+.Ssection h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #6a11cb;
+}
+
+.Ssection p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* ===== Skills Section ===== */
+.Tsection {
+    background: #f0f4f8;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.Tsection h4 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #2575fc;
+}
+
+.Tsection p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* ===== Hobbies Section ===== */
+.Hobbies {
+    background: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.Hobbies h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ff6f61;
+}
+
+.Hobbies ul {
+    list-style-type: disc;
+    margin: 20px auto;
+    max-width: 500px;
+    text-align: left;
+}
+
+.Hobbies li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+/* ===== Footer ===== */
+.footer {
+    background: #182848;
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer h5 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: #ffb400;
+}
+
+.footer p {
+    margin-bottom: 20px;
+}
+
+.footer .socials {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.Lbtn {
+    padding: 12px 18px;
+    border: 2px solid #fff;
+    border-radius: 25px;
+    background: transparent;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.Lbtn:hover {
+    background: #ffb400;
+    color: #182848;
+    transform: scale(1.1);
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+    .head nav ul.list {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .Fsection h2 {
+        font-size: 2rem;
+    }
+
+    .Fsection p {
+        font-size: 1rem;
+    }
+
+    .Ssection, .Tsection, .Hobbies {
+        padding: 50px 15px;
+    }
+}
+
+
